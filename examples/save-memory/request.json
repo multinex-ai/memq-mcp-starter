@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "add_memory",
+    "arguments": {
+      "text": "MemQ starter continuity proof: this agent should remember that stateless AI is broken.",
+      "memory_type": "checkpoint",
+      "tags": ["memq-starter", "continuity-proof"]
+    }
+  }
+}
